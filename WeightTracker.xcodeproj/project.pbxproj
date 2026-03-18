@@ -6,17 +6,28 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		CF6857972F6B296300FB5752 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = CF6857932F6B296300FB5752 /* Assets.xcassets */; };
+		CF6857982F6B296300FB5752 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF6857942F6B296300FB5752 /* ContentView.swift */; };
+		CF6857992F6B296300FB5752 /* WeightTrackerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF6857952F6B296300FB5752 /* WeightTrackerApp.swift */; };
+		CF6857A52F6B29BE00FB5752 /* AddEntryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF6857A42F6B29B900FB5752 /* AddEntryView.swift */; };
+		CF6857A72F6B29C600FB5752 /* EntriesListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF6857A62F6B29C100FB5752 /* EntriesListView.swift */; };
+		CF6857A92F6B29D300FB5752 /* ChartsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF6857A82F6B29CA00FB5752 /* ChartsView.swift */; };
+		CF6857AB2F6B2A5000FB5752 /* MainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF6857AA2F6B2A4A00FB5752 /* MainView.swift */; };
+		CF6857AD2F6B2CE200FB5752 /* ExerciseEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF6857AC2F6B2CDB00FB5752 /* ExerciseEntry.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
+		CF6857932F6B296300FB5752 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		CF6857942F6B296300FB5752 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		CF6857952F6B296300FB5752 /* WeightTrackerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeightTrackerApp.swift; sourceTree = "<group>"; };
+		CF6857A42F6B29B900FB5752 /* AddEntryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddEntryView.swift; sourceTree = "<group>"; };
+		CF6857A62F6B29C100FB5752 /* EntriesListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EntriesListView.swift; sourceTree = "<group>"; };
+		CF6857A82F6B29CA00FB5752 /* ChartsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChartsView.swift; sourceTree = "<group>"; };
+		CF6857AA2F6B2A4A00FB5752 /* MainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainView.swift; sourceTree = "<group>"; };
+		CF6857AC2F6B2CDB00FB5752 /* ExerciseEntry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExerciseEntry.swift; sourceTree = "<group>"; };
 		CF958EDC2F6B08B400CFD367 /* WeightTracker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WeightTracker.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		CF958EDE2F6B08B400CFD367 /* WeightTracker */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = WeightTracker;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		CF958ED92F6B08B400CFD367 /* Frameworks */ = {
@@ -29,10 +40,73 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		CF6857962F6B296300FB5752 /* WeightTracker */ = {
+			isa = PBXGroup;
+			children = (
+				CF68579F2F6B299000FB5752 /* WeightTrackerApp */,
+				CF68579E2F6B298700FB5752 /* ContentView */,
+				CF68579D2F6B298100FB5752 /* Assets */,
+				CF68579C2F6B297C00FB5752 /* Views */,
+				CF68579B2F6B297500FB5752 /* Models */,
+				CF68579A2F6B296800FB5752 /* App */,
+				CF6857932F6B296300FB5752 /* Assets.xcassets */,
+				CF6857942F6B296300FB5752 /* ContentView.swift */,
+			);
+			path = WeightTracker;
+			sourceTree = "<group>";
+		};
+		CF68579A2F6B296800FB5752 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				CF6857952F6B296300FB5752 /* WeightTrackerApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		CF68579B2F6B297500FB5752 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				CF6857AC2F6B2CDB00FB5752 /* ExerciseEntry.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		CF68579C2F6B297C00FB5752 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				CF6857AA2F6B2A4A00FB5752 /* MainView.swift */,
+				CF6857A82F6B29CA00FB5752 /* ChartsView.swift */,
+				CF6857A62F6B29C100FB5752 /* EntriesListView.swift */,
+				CF6857A42F6B29B900FB5752 /* AddEntryView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		CF68579D2F6B298100FB5752 /* Assets */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Assets;
+			sourceTree = "<group>";
+		};
+		CF68579E2F6B298700FB5752 /* ContentView */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = ContentView;
+			sourceTree = "<group>";
+		};
+		CF68579F2F6B299000FB5752 /* WeightTrackerApp */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = WeightTrackerApp;
+			sourceTree = "<group>";
+		};
 		CF958ED32F6B08B400CFD367 = {
 			isa = PBXGroup;
 			children = (
-				CF958EDE2F6B08B400CFD367 /* WeightTracker */,
+				CF6857962F6B296300FB5752 /* WeightTracker */,
 				CF958EDD2F6B08B400CFD367 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -59,9 +133,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				CF958EDE2F6B08B400CFD367 /* WeightTracker */,
 			);
 			name = WeightTracker;
 			packageProductDependencies = (
@@ -109,6 +180,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				CF6857972F6B296300FB5752 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -119,6 +191,13 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				CF6857A92F6B29D300FB5752 /* ChartsView.swift in Sources */,
+				CF6857AD2F6B2CE200FB5752 /* ExerciseEntry.swift in Sources */,
+				CF6857AB2F6B2A5000FB5752 /* MainView.swift in Sources */,
+				CF6857982F6B296300FB5752 /* ContentView.swift in Sources */,
+				CF6857A72F6B29C600FB5752 /* EntriesListView.swift in Sources */,
+				CF6857A52F6B29BE00FB5752 /* AddEntryView.swift in Sources */,
+				CF6857992F6B296300FB5752 /* WeightTrackerApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
